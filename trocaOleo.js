@@ -2,11 +2,11 @@ const ultimaTroca = 35000
 const intervaloTroca = 3000
 const kmAtual = 38800
 
-let resultado = ultimaTroca + intervaloTroca;
+let proximaTroca = ultimaTroca + intervaloTroca;
 
-console.log(resultado)
+console.log(proximaTroca)
 
-let trocaDeOleo = resultado - kmAtual;
+let trocaDeOleo = proximaTroca - kmAtual;
 
 if (trocaDeOleo > 0) {
     console.log(`Faltam ${trocaDeOleo} km para a próxima troca de óleo!`)
