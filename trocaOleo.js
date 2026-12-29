@@ -1,6 +1,15 @@
 const ultimaTroca = 35000
-const intervaloTroca = 3000
-const kmAtual = 38000
+const intervaloTrocaUsuario = 0
+const kmAtual = 38800
+const intervaloTrocaManual = 5000
+
+let intervaloTroca
+
+if(intervaloTrocaUsuario > 0) {
+    intervaloTroca = intervaloTrocaUsuario
+} else {
+    intervaloTroca = intervaloTrocaManual
+}
 
 let proximaTroca = ultimaTroca + intervaloTroca;
 
