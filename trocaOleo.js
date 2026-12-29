@@ -1,15 +1,9 @@
 const ultimaTroca = 35000
-const intervaloTrocaUsuario = 0
+const intervaloTrocaUsuario = 3000
 const kmAtual = 38800
 const intervaloTrocaManual = 5000
 
-let intervaloTroca
-
-if(intervaloTrocaUsuario > 0) {
-    intervaloTroca = intervaloTrocaUsuario
-} else {
-    intervaloTroca = intervaloTrocaManual
-}
+let intervaloTroca = escolherIntervalo(intervaloTrocaUsuario, intervaloTrocaManual)
 
 let proximaTroca = calcularProximaTroca(ultimaTroca, intervaloTroca);
 
@@ -27,4 +21,13 @@ if (trocaDeOleo > 500) {
 
 function calcularProximaTroca (ultimaTroca, intervaloTroca){
     return ultimaTroca + intervaloTroca
+}
+
+function escolherIntervalo (intervaloTrocaUsuario, intervaloTrocaManual) {
+    if(intervaloTrocaUsuario > 0) {
+        return intervaloTrocaUsuario
+    } else {
+        return intervaloTrocaManual
+    }
+
 }
