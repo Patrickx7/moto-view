@@ -11,7 +11,7 @@ if(intervaloTrocaUsuario > 0) {
     intervaloTroca = intervaloTrocaManual
 }
 
-let proximaTroca = ultimaTroca + intervaloTroca;
+let proximaTroca = calcularProximaTroca(ultimaTroca, intervaloTroca);
 
 console.log(proximaTroca)
 
@@ -23,4 +23,8 @@ if (trocaDeOleo > 500) {
     console.log(`Atenção: Faltam ${trocaDeOleo} km para troca de óleo. Já vale agendar!`)
 } else {
     console.log(`Sua troca de óleo venceu! está andando com óleo ruim á ${Math.abs(trocaDeOleo)} km!`)
+}
+
+function calcularProximaTroca (ultimaTroca, intervaloTroca){
+    return ultimaTroca + intervaloTroca
 }
